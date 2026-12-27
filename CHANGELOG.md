@@ -1,3 +1,9 @@
+## [1.0.30](https://github.com/NicolasOmar/react-key-generator/compare/v1.0.29...v1.0.30) (2026-12-27)
+
+### Bug Fixes
+
+* update minor versions and npm audit warnings ([70067a0](https://github.com/NicolasOmar/react-key-generator/commit/70067a08aba090b55c5b3161d36d6e269238c755))
+
 ## [1.0.29](https://github.com/NicolasOmar/react-key-generator/compare/v1.0.28...v1.0.29) (2026-12-20)
 
 ### Bug Fixes
